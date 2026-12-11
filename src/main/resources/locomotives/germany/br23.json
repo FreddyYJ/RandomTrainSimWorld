@@ -1,0 +1,15 @@
+{
+  "name": "BR 23",
+  "nation": "Germany",
+  "liveries": [
+    "DBB"
+  ],
+  "type": "Steam Locomotive",
+  "manufacturer": "Henschel & Sohn, Arnold Jung Lokomotivfabrik, Krupp, Maschinenfabrik Esslingen",
+  "power": "N/A",
+  "max_speed": "110 km/h (68 mph)",
+  "manufactured_year": "1950-1959",
+  "gauge": "Standard Gauge (1,435 mm)",
+  "total": 105,
+  "description": "The steam locomotives of Class 23 were German passenger train locomotives developed in the 1950s for the Deutsche Bundesbahn. They had a 2-6-2 wheel arrangement and were equipped with Class 2'2' T 31 tenders. They were designed to replace the once ubiquitous Prussian P 8 engines that had been built between 1908 and 1924 and, in their day, were the most numerous post-war replacement class."
+}

@@ -49,6 +49,6 @@ public class RouteTest {
     public void testRoutesRead() {
         // Load every route from the bundled resources
         Main main = new Main();
-        assertEquals(86, main.routes.size());
+        assertEquals(87, main.routes.size());
     }
 }

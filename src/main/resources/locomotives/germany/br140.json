@@ -2,7 +2,8 @@
   "name": "BR 140",
   "nation": "Germany",
   "liveries": [
-    "DB"
+    "DB",
+    "DBB"
   ],
   "type": "Electric Locomotive",
   "manufacturer": "Krauss-Maffei, Krupp, Henschel, Siemems, AEG, BBC",

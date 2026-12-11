@@ -1,0 +1,55 @@
+{
+  "name": "Neckartalbahn",
+  "locomotives": {
+    "germany/br23": [
+      "DBB"
+    ],
+    "germany/br140": [
+      "DBB"
+    ],
+    "germany/br103": [
+      "DB"
+    ],
+    "germany/br111": [
+      "DBB"
+    ],
+    "germany/br194": [
+      "Green Crocodile"
+    ],
+    "germany/br218": [
+      "DBB"
+    ]
+  },
+  "nation": "Germany",
+  "journey": [
+    "Historic Journeys"
+  ],
+  "scenario": {
+    "Afreight": {
+      "difficulty": 2,
+      "length": "0:45",
+      "locomotive": ["BR 140 DBB"]
+    },
+    "Bahnwork": {
+      "difficulty": 4,
+      "length": "1:00",
+      "locomotive": ["BR 23 DBB"]
+    },
+    "A Steamy Good Time": {
+      "difficulty": 3,
+      "length": "1:25",
+      "locomotive": ["BR 23 DBB"]
+    },
+    "Schön, Schöner, Schönau": {
+      "difficulty": 3,
+      "length": "2:00",
+      "locomotive": ["BR 23 DBB"]
+    },
+    "History is Key": {
+      "difficulty": 4,
+      "length": "1:00",
+      "locomotive": ["BR 23 DBB", "BR 140 DBB"]
+    }
+  },
+  "description": "From Old Earth Games; the Spirit of Steam echos through the European countryside, as Train Sim World’s first German steam locomotive, the iconic BR 23, roars into life with the 1970s Neckartalbahn! Employ electric & steam traction on mixed-traffic duties along the Neckar Valley between Heidelberg and Neckarelz.\n\nThe Neckartalbahn’s first section dates back to 1862, but the full route following the path of the Neckar was not built until the late 1870s. The line became a key corridor through to the likes of Würzburg and Heilbronn, warranting a 2nd track by the early 1900s, as well as the relocation of Heidelberg and the beginning of electrification by 1955. Regular electric service would be in full swing by the 1970s, although a mix of traction remained into the decade."
+}

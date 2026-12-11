@@ -29,6 +29,11 @@ An installer will be stored in `build/jpackage`.
 Documentation: https://freddyyj.github.io/RandomTrainSimWorld/
 
 ## Changelog
+v2.0.2
+* Add a new route 'Neckartalbahn'
+* Add a new locomotive 'BR 23'
+* Add 'DBB' livery in BR 140
+
 v2.0.1
 * Add a journey and scenarios for Cargo Line 8: Taschenwagen in S-Bahn Vorarlberg
 
