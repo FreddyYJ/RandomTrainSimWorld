@@ -1,0 +1,71 @@
+{
+  "name": "Birmingham to Shrewsbury",
+  "locomotives": {
+    "uk/class158": [
+      "Transport for Wales"
+    ],
+    "uk/class66": [
+      "DB",
+      "EWS",
+      "EWS RHTT"
+    ],
+    "uk/class70": [
+      "Freightliner"
+    ],
+    "uk/class150": [
+      "Transport for Wales"
+    ],
+    "uk/class170": [
+      "West Midlands Trains"
+    ],
+    "uk/class220": [
+      "CrossCountry"
+    ],
+    "uk/class323": [
+      "West Midlands Trains",
+      "Regional Railways"
+    ],
+    "uk/class350": [
+      "London Midland"
+    ],
+    "uk/class390": [
+      "Avanti West Coast"
+    ],
+    "uk/class805": [
+      "Avanti West Coast"
+    ]
+  },
+  "nation": "UK",
+  "journey": [
+    "The Sunday Shift",
+    "Weekday Workings"
+  ],
+  "scenario": {
+    "The Grand Old Flood of Wellington": {
+      "difficulty": 3,
+      "length": "1:10",
+      "locomotive": ["Class 158 TfW"]
+    },
+    "Limp It Home": {
+      "difficulty": 3,
+      "length": "1:10",
+      "locomotive": ["Class 158 TfW"]
+    },
+    "Guard on Duty": {
+      "difficulty": 2,
+      "length": "0:55",
+      "locomotive": ["Class 158 TfW"]
+    },
+    "Tour de Shrewsbury": {
+      "difficulty": 2,
+      "length": "0:45",
+      "locomotive": ["Class 158 TfW"]
+    },
+    "Airshow Aftermath": {
+      "difficulty": 3,
+      "length": "1:55",
+      "locomotive": ["Class 158 TfW"]
+    }
+  },
+  "description": "Set course for Shropshire onboard Express Sprinter traction, as All Aboard Studios further expand West Midlands territory in Train Sim World! As a Transport for Wales driver, work on the English side of the border out of the busy hub of Birmingham, through the suburbs, and across the hillside towns to historic Shrewsbury!\n\nThe aptly named Shrewsbury and Birmingham Railway was a joint line constructed in conjunction with multiple companies as an intended offshoot from the Stour Valley Line. Built to meet local demands, the S&BR quickly became an important mainline, at least once a temporary terminus in Wolverhampton was replaced with a through station. Since electrification arrived on the West Coast Main Line however, traffic changed tone to primarily be a long-distance secondary line connecting the West Midlands, Shropshire and onward to Wales."
+}

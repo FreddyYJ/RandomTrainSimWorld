@@ -29,6 +29,11 @@ An installer will be stored in `build/jpackage`.
 Documentation: https://freddyyj.github.io/RandomTrainSimWorld/
 
 ## Changelog
+v2.0.3
+* Add a new route 'Birmingham to Shrewsbury'
+* Add 'Class 158' to Birmingham to Shrewsbury
+* Add 'Transport for Wales' livery to Class 158
+
 v2.0.2
 * Add a new route 'Neckartalbahn'
 * Add a new locomotive 'BR 23'
